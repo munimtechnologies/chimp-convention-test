@@ -1,0 +1,113 @@
+{
+ "headline": "SURVIVES_BETWEEN_SITES_ONLY",
+ "dyad_reading": "DYAD_SURVIVES",
+ "predictions": [
+  {
+   "id": "P1",
+   "prediction": "loader passes (no LOADER_STOP)",
+   "prior": 0.85,
+   "outcome": true,
+   "brier": 0.022500000000000006
+  },
+  {
+   "id": "P2",
+   "prediction": "R0: naive call-level MI permutation p <= .05 (reproduces the authors' significant MI)",
+   "prior": 0.9,
+   "outcome": true,
+   "brier": 0.009999999999999995
+  },
+  {
+   "id": "P3",
+   "prediction": "number of community-season units U is between 7 and 14",
+   "prior": 0.55,
+   "outcome": false,
+   "brier": 0.30250000000000005
+  },
+  {
+   "id": "P4",
+   "prediction": "T1: community-level MI p <= .05",
+   "prior": 0.55,
+   "outcome": true,
+   "brier": 0.20249999999999996
+  },
+  {
+   "id": "P5",
+   "prediction": "T3: naive dyad-level overlap difference (role model > none) p <= .05",
+   "prior": 0.7,
+   "outcome": true,
+   "brier": 0.09000000000000002
+  },
+  {
+   "id": "P6",
+   "prediction": "T3: community-level dyad overlap p <= .05",
+   "prior": 0.4,
+   "outcome": true,
+   "brier": 0.36
+  },
+  {
+   "id": "P7",
+   "prediction": "T2: plug-in context entropy higher in no-role-model units than role-model units",
+   "prior": 0.85,
+   "outcome": true,
+   "brier": 0.022500000000000006
+  },
+  {
+   "id": "P8",
+   "prediction": "T2: rarefied context entropy still higher in no-role-model units",
+   "prior": 0.8,
+   "outcome": true,
+   "brier": 0.03999999999999998
+  },
+  {
+   "id": "P9",
+   "prediction": "T2: rarefied entropy community-level p <= .05",
+   "prior": 0.45,
+   "outcome": true,
+   "brier": 0.30250000000000005
+  },
+  {
+   "id": "P10",
+   "prediction": "T4: within Tacugama the MI contrast is UNDERPOWERED_BY_DESIGN or NO_CONTRAST",
+   "prior": 0.55,
+   "outcome": true,
+   "brier": 0.20249999999999996
+  },
+  {
+   "id": "P11",
+   "prediction": "T5: caller-level MI permutation p <= .05",
+   "prior": 0.8,
+   "outcome": true,
+   "brier": 0.03999999999999998
+  },
+  {
+   "id": "P12",
+   "prediction": "Spearman(calls per unit, plug-in entropy) > 0",
+   "prior": 0.5,
+   "outcome": true,
+   "brier": 0.25
+  },
+  {
+   "id": "P13",
+   "prediction": "headline is SURVIVES_BETWEEN_SITES_ONLY",
+   "prior": 0.35,
+   "outcome": true,
+   "brier": 0.42250000000000004
+  },
+  {
+   "id": "P14",
+   "prediction": "headline is FAILS_CLUSTER_CALIBRATION",
+   "prior": 0.25,
+   "outcome": false,
+   "brier": 0.0625
+  },
+  {
+   "id": "P15",
+   "prediction": "calibration: naive call-level test fires (p <= .05) in >= 50% of no-effect worlds",
+   "prior": 0.7,
+   "outcome": true,
+   "brier": 0.09000000000000002
+  }
+ ],
+ "n_graded": 15,
+ "brier_mean": 0.1613333333333333
+}

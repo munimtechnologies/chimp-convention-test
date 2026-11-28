@@ -1,0 +1,741 @@
+{
+ "seed": 20261124,
+ "alpha": 0.05,
+ "n_units": 18,
+ "n_calls": 1316,
+ "units": [
+  {
+   "group": "A Group",
+   "season": "2022",
+   "label": "Y",
+   "population": "Tacugama",
+   "n_calls": 182,
+   "entropy_plugin_bits": 1.425312056553476,
+   "modal_context": "Groom",
+   "modal_share": 0.5
+  },
+  {
+   "group": "A Group",
+   "season": "2024",
+   "label": "Y",
+   "population": "Tacugama",
+   "n_calls": 107,
+   "entropy_plugin_bits": 0.44790785891493196,
+   "modal_context": "Groom",
+   "modal_share": 0.9065420560747663
+  },
+  {
+   "group": "East",
+   "season": "2019",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 98,
+   "entropy_plugin_bits": 0.1641343332046879,
+   "modal_context": "Groom",
+   "modal_share": 0.9795918367346939
+  },
+  {
+   "group": "East",
+   "season": "2020",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 47,
+   "entropy_plugin_bits": -0.0,
+   "modal_context": "Groom",
+   "modal_share": 1.0
+  },
+  {
+   "group": "East",
+   "season": "2023",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 55,
+   "entropy_plugin_bits": 0.3760198509692728,
+   "modal_context": "Groom",
+   "modal_share": 0.9272727272727272
+  },
+  {
+   "group": "East",
+   "season": "2024",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 205,
+   "entropy_plugin_bits": 0.25990715092221867,
+   "modal_context": "Groom",
+   "modal_share": 0.9560975609756097
+  },
+  {
+   "group": "North",
+   "season": "2019",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 2,
+   "entropy_plugin_bits": -0.0,
+   "modal_context": "Groom",
+   "modal_share": 1.0
+  },
+  {
+   "group": "North",
+   "season": "2020",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 90,
+   "entropy_plugin_bits": 0.08807225904068132,
+   "modal_context": "Groom",
+   "modal_share": 0.9888888888888889
+  },
+  {
+   "group": "North",
+   "season": "2023",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 33,
+   "entropy_plugin_bits": -0.0,
+   "modal_context": "Groom",
+   "modal_share": 1.0
+  },
+  {
+   "group": "North",
+   "season": "2024",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 38,
+   "entropy_plugin_bits": 0.3984592740952357,
+   "modal_context": "Groom",
+   "modal_share": 0.9210526315789473
+  },
+  {
+   "group": "North-East",
+   "season": "2023",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 26,
+   "entropy_plugin_bits": -0.0,
+   "modal_context": "Groom",
+   "modal_share": 1.0
+  },
+  {
+   "group": "Nursery",
+   "season": "2022",
+   "label": "N",
+   "population": "Tacugama",
+   "n_calls": 86,
+   "entropy_plugin_bits": 2.532383578011257,
+   "modal_context": "Rest",
+   "modal_share": 0.36046511627906974
+  },
+  {
+   "group": "Nursery",
+   "season": "2024",
+   "label": "N",
+   "population": "Tacugama",
+   "n_calls": 87,
+   "entropy_plugin_bits": 1.7923230966884183,
+   "modal_context": "Give aggression",
+   "modal_share": 0.632183908045977
+  },
+  {
+   "group": "Quarantine",
+   "season": "2024",
+   "label": "N",
+   "population": "Tacugama",
+   "n_calls": 11,
+   "entropy_plugin_bits": 2.2312702546075758,
+   "modal_context": "Play",
+   "modal_share": 0.2727272727272727
+  },
+  {
+   "group": "South",
+   "season": "2019",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 29,
+   "entropy_plugin_bits": 0.21639693245126462,
+   "modal_context": "Groom",
+   "modal_share": 0.9655172413793104
+  },
+  {
+   "group": "South",
+   "season": "2020",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 49,
+   "entropy_plugin_bits": 0.3322866302216151,
+   "modal_context": "Groom",
+   "modal_share": 0.9387755102040817
+  },
+  {
+   "group": "South",
+   "season": "2024",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 142,
+   "entropy_plugin_bits": -0.0,
+   "modal_context": "Groom",
+   "modal_share": 1.0
+  },
+  {
+   "group": "Tom&Nico",
+   "season": "2022",
+   "label": "N",
+   "population": "Tacugama",
+   "n_calls": 29,
+   "entropy_plugin_bits": 1.9468642921079098,
+   "modal_context": "Pant-hoot",
+   "modal_share": 0.4827586206896552
+  }
+ ],
+ "R0_naive_call_mi": {
+  "observed": 0.3707300958386186,
+  "p": 0.0001999600079984003,
+  "n_perm": 5000,
+  "n": 1316
+ },
+ "T1_community_mi": {
+  "status": "OK",
+  "n_units": 18,
+  "n_y": 14,
+  "n_assignments": 3060,
+  "exhaustive": true,
+  "observed": 0.3707300958386186,
+  "p": 0.00065359477124183,
+  "min_attainable_p": 0.000326797385620915,
+  "null_mean": 0.08495077479620326
+ },
+ "T2_entropy": {
+  "spearman_n_vs_plugin_entropy": 0.1095515468738939,
+  "plugin_community": {
+   "status": "OK",
+   "n_units": 18,
+   "n_y": 14,
+   "n_assignments": 3060,
+   "exhaustive": true,
+   "observed": 1.8608177091842626,
+   "p": 0.000326797385620915,
+   "min_attainable_p": 0.000326797385620915,
+   "null_mean": 1.9040687690303337e-16
+  },
+  "rarefied_community": {
+   "status": "OK",
+   "n_units": 17,
+   "n_y": 13,
+   "n_assignments": 2380,
+   "exhaustive": true,
+   "observed": 1.6305750401402899,
+   "p": 0.0004201680672268908,
+   "min_attainable_p": 0.0004201680672268908,
+   "null_mean": 2.209250522951572e-16,
+   "rarefy_to_calls": 11,
+   "n_units_excluded_below_floor": 1,
+   "rarefied_entropy_by_unit": [
+    {
+     "group": "A Group",
+     "season": "2022",
+     "label": "Y",
+     "H": 1.2322250157094758
+    },
+    {
+     "group": "A Group",
+     "season": "2024",
+     "label": "Y",
+     "H": 0.3779560046525831
+    },
+    {
+     "group": "East",
+     "season": "2019",
+     "label": "Y",
+     "H": 0.1057611255714551
+    },
+    {
+     "group": "East",
+     "season": "2020",
+     "label": "Y",
+     "H": 0.0
+    },
+    {
+     "group": "East",
+     "season": "2023",
+     "label": "Y",
+     "H": 0.31474022257507817
+    },
+    {
+     "group": "East",
+     "season": "2024",
+     "label": "Y",
+     "H": 0.1933327278636578
+    },
+    {
+     "group": "North",
+     "season": "2020",
+     "label": "Y",
+     "H": 0.05515687185864994
+    },
+    {
+     "group": "North",
+     "season": "2023",
+     "label": "Y",
+     "H": 0.0
+    },
+    {
+     "group": "North",
+     "season": "2024",
+     "label": "Y",
+     "H": 0.33844485982944433
+    },
+    {
+     "group": "North-East",
+     "season": "2023",
+     "label": "Y",
+     "H": 0.0
+    },
+    {
+     "group": "Nursery",
+     "season": "2022",
+     "label": "N",
+     "H": 2.071113486651444
+    },
+    {
+     "group": "Nursery",
+     "season": "2024",
+     "label": "N",
+     "H": 1.426242387348806
+    },
+    {
+     "group": "Quarantine",
+     "season": "2024",
+     "label": "N",
+     "H": 2.2312702546075758
+    },
+    {
+     "group": "South",
+     "season": "2019",
+     "label": "Y",
+     "H": 0.17272231586015477
+    },
+    {
+     "group": "South",
+     "season": "2020",
+     "label": "Y",
+     "H": 0.27052726525395426
+    },
+    {
+     "group": "South",
+     "season": "2024",
+     "label": "Y",
+     "H": 0.0
+    },
+    {
+     "group": "Tom&Nico",
+     "season": "2022",
+     "label": "N",
+     "H": 1.7354790809300875
+    }
+   ]
+  }
+ },
+ "young": {
+  "n_calls": 174,
+  "n_units": 10,
+  "naive_mi": {
+   "observed": 0.45812227621976,
+   "p": 0.0001999600079984003,
+   "n_perm": 5000,
+   "n": 174
+  },
+  "community_mi": {
+   "status": "OK",
+   "n_units": 10,
+   "n_y": 8,
+   "n_assignments": 45,
+   "exhaustive": true,
+   "observed": 0.45812227621976,
+   "p": 0.022222222222222223,
+   "min_attainable_p": 0.022222222222222223,
+   "null_mean": 0.12931271714961623
+  },
+  "entropy": {
+   "spearman_n_vs_plugin_entropy": 0.5828659631828563,
+   "plugin_community": {
+    "status": "OK",
+    "n_units": 10,
+    "n_y": 8,
+    "n_assignments": 45,
+    "exhaustive": true,
+    "observed": 2.0662613337413185,
+    "p": 0.022222222222222223,
+    "min_attainable_p": 0.022222222222222223,
+    "null_mean": -1.5049689889363234e-16
+   },
+   "rarefied_community": {
+    "status": "UNDERPOWERED_BY_DESIGN",
+    "n_units": 5,
+    "n_y": 3,
+    "n_assignments": 10,
+    "exhaustive": true,
+    "observed": 1.7563532463239708,
+    "p": 0.1,
+    "min_attainable_p": 0.1,
+    "null_mean": 2.6645352591003756e-16,
+    "rarefy_to_calls": 11,
+    "n_units_excluded_below_floor": 5,
+    "rarefied_entropy_by_unit": [
+     {
+      "group": "East",
+      "season": "2023",
+      "label": "Y",
+      "H": 0.7050969673338925
+     },
+     {
+      "group": "East",
+      "season": "2024",
+      "label": "Y",
+      "H": 0.3762094208048155
+     },
+     {
+      "group": "Nursery",
+      "season": "2022",
+      "label": "N",
+      "H": 2.1234618328608676
+     },
+     {
+      "group": "Quarantine",
+      "season": "2024",
+      "label": "N",
+      "H": 2.2312702546075758
+     },
+     {
+      "group": "South",
+      "season": "2019",
+      "label": "Y",
+      "H": 0.1817320040920458
+     }
+    ]
+   }
+  }
+ },
+ "T4_tacugama": {
+  "n_units": 6,
+  "n_y": 2,
+  "mi": {
+   "status": "UNDERPOWERED_BY_DESIGN",
+   "n_units": 6,
+   "n_y": 2,
+   "n_assignments": 15,
+   "exhaustive": true,
+   "observed": 0.43037887169936045,
+   "p": 0.13333333333333333,
+   "min_attainable_p": 0.06666666666666667,
+   "null_mean": 0.24769826042323606
+  },
+  "mi_naive": {
+   "observed": 0.43037887169936045,
+   "p": 0.0001999600079984003,
+   "n_perm": 5000,
+   "n": 502
+  },
+  "entropy": {
+   "status": "UNDERPOWERED_BY_DESIGN",
+   "n_units": 6,
+   "n_y": 2,
+   "n_assignments": 15,
+   "exhaustive": true,
+   "observed": 1.0601929500500669,
+   "p": 0.06666666666666667,
+   "min_attainable_p": 0.06666666666666667,
+   "null_mean": 5.921189464667501e-17,
+   "rarefy_to_calls": 11,
+   "n_units_excluded_below_floor": 0,
+   "rarefied_entropy_by_unit": [
+    {
+     "group": "A Group",
+     "season": "2022",
+     "label": "Y",
+     "H": 1.2284005852847812
+    },
+    {
+     "group": "A Group",
+     "season": "2024",
+     "label": "Y",
+     "H": 0.38525802779722323
+    },
+    {
+     "group": "Nursery",
+     "season": "2022",
+     "label": "N",
+     "H": 2.0777679655671535
+    },
+    {
+     "group": "Nursery",
+     "season": "2024",
+     "label": "N",
+     "H": 1.4214084100762292
+    },
+    {
+     "group": "Quarantine",
+     "season": "2024",
+     "label": "N",
+     "H": 2.2312702546075758
+    },
+    {
+     "group": "Tom&Nico",
+     "season": "2022",
+     "label": "N",
+     "H": 1.7376423961133176
+    }
+   ]
+  }
+ },
+ "a_group_descriptive": [
+  {
+   "group": "A Group",
+   "season": "2022",
+   "label": "Y",
+   "population": "Tacugama",
+   "n_calls": 182,
+   "entropy_plugin_bits": 1.425312056553476,
+   "modal_context": "Groom",
+   "modal_share": 0.5,
+   "jsd_to_tai_pooled_bits": 0.26117484188477286
+  },
+  {
+   "group": "A Group",
+   "season": "2024",
+   "label": "Y",
+   "population": "Tacugama",
+   "n_calls": 107,
+   "entropy_plugin_bits": 0.44790785891493196,
+   "modal_context": "Groom",
+   "modal_share": 0.9065420560747663,
+   "jsd_to_tai_pooled_bits": 0.01953122522559223
+  }
+ ],
+ "T5_callers": {
+  "n_callers": 91,
+  "n_calls": 1240,
+  "caller_level": {
+   "status": "OK",
+   "observed": 0.3900239669813346,
+   "p": 0.0001999600079984003,
+   "n_perm": 5000,
+   "n_clusters": 91,
+   "n_y": 72
+  },
+  "naive_call_level": {
+   "observed": 0.3900239669813346,
+   "p": 0.0001999600079984003,
+   "n_perm": 5000,
+   "n": 1240
+  },
+  "tacugama_caller_level": {
+   "status": "OK",
+   "observed": 0.44059950223533095,
+   "p": 0.004199160167966407,
+   "n_perm": 5000,
+   "n_clusters": 30,
+   "n_y": 11
+  }
+ },
+ "T3_dyads": {
+  "n_dyads": 662,
+  "naive": {
+   "status": "OK",
+   "observed": 0.5899087177801838,
+   "p": 0.0001999600079984003,
+   "n_perm": 5000,
+   "n": 662
+  },
+  "n_units": 18,
+  "units": [
+   {
+    "group": "A Group",
+    "season": "S1AT",
+    "label": "Y",
+    "n_dyads": 45,
+    "mean_overlap": 0.3859259258888889
+   },
+   {
+    "group": "A Group",
+    "season": "S2A",
+    "label": "Y",
+    "n_dyads": 15,
+    "mean_overlap": 0.8333333333333334
+   },
+   {
+    "group": "East",
+    "season": "S1AA",
+    "label": "Y",
+    "n_dyads": 28,
+    "mean_overlap": 0.875
+   },
+   {
+    "group": "East",
+    "season": "S1T",
+    "label": "Y",
+    "n_dyads": 21,
+    "mean_overlap": 0.730158730142857
+   },
+   {
+    "group": "East",
+    "season": "S2AM",
+    "label": "Y",
+    "n_dyads": 105,
+    "mean_overlap": 0.7238095238095238
+   },
+   {
+    "group": "East",
+    "season": "S2T",
+    "label": "Y",
+    "n_dyads": 66,
+    "mean_overlap": 1.0
+   },
+   {
+    "group": "North",
+    "season": "S1AA",
+    "label": "Y",
+    "n_dyads": 15,
+    "mean_overlap": 1.0
+   },
+   {
+    "group": "North",
+    "season": "S1T",
+    "label": "Y",
+    "n_dyads": 1,
+    "mean_overlap": 1.0
+   },
+   {
+    "group": "North",
+    "season": "S2AM",
+    "label": "Y",
+    "n_dyads": 15,
+    "mean_overlap": 0.8333333333333334
+   },
+   {
+    "group": "North",
+    "season": "S2T",
+    "label": "Y",
+    "n_dyads": 28,
+    "mean_overlap": 0.875
+   },
+   {
+    "group": "North-East",
+    "season": "S1AA",
+    "label": "Y",
+    "n_dyads": 10,
+    "mean_overlap": 1.0
+   },
+   {
+    "group": "Nursery",
+    "season": "S1AT",
+    "label": "N",
+    "n_dyads": 91,
+    "mean_overlap": 0.2686420721868131
+   },
+   {
+    "group": "Nursery",
+    "season": "S2A",
+    "label": "N",
+    "n_dyads": 6,
+    "mean_overlap": 0.12261904766666666
+   },
+   {
+    "group": "Quarantine",
+    "season": "S2A",
+    "label": "N",
+    "n_dyads": 3,
+    "mean_overlap": 0.2333333333333333
+   },
+   {
+    "group": "South",
+    "season": "S1T",
+    "label": "Y",
+    "n_dyads": 10,
+    "mean_overlap": 0.8
+   },
+   {
+    "group": "South",
+    "season": "S2AM",
+    "label": "Y",
+    "n_dyads": 136,
+    "mean_overlap": 1.0
+   },
+   {
+    "group": "South",
+    "season": "S2T",
+    "label": "Y",
+    "n_dyads": 66,
+    "mean_overlap": 0.8484848484848485
+   },
+   {
+    "group": "Tom&Nico",
+    "season": "S1AT",
+    "label": "N",
+    "n_dyads": 1,
+    "mean_overlap": 0.0
+   }
+  ],
+  "community": {
+   "status": "OK",
+   "n_units": 18,
+   "n_y": 14,
+   "n_assignments": 3060,
+   "exhaustive": true,
+   "observed": 0.589908717780184,
+   "p": 0.000326797385620915,
+   "min_attainable_p": 0.000326797385620915,
+   "null_mean": 0.003989802566245364
+  },
+  "community_unit_means": {
+   "status": "OK",
+   "n_units": 18,
+   "n_y": 14,
+   "n_assignments": 3060,
+   "exhaustive": true,
+   "observed": 0.6942117934884957,
+   "p": 0.000326797385620915,
+   "min_attainable_p": 0.000326797385620915,
+   "null_mean": 5.1084771852033344e-17
+  },
+  "tacugama": {
+   "status": "UNDERPOWERED_BY_DESIGN",
+   "n_units": 6,
+   "n_y": 2,
+   "n_assignments": 15,
+   "exhaustive": true,
+   "observed": 0.24151893760148524,
+   "p": 0.26666666666666666,
+   "min_attainable_p": 0.06666666666666667,
+   "null_mean": 0.008152816449081723
+  },
+  "adjusted": {
+   "n": 662,
+   "uses_min_age": true,
+   "naive": {
+    "status": "OK",
+    "observed": 0.4736752280723937,
+    "p": 0.0001999600079984003,
+    "n_perm": 5000,
+    "n": 662
+   },
+   "community": {
+    "status": "OK",
+    "n_units": 18,
+    "n_y": 14,
+    "n_assignments": 3060,
+    "exhaustive": true,
+    "observed": 0.4736752280723936,
+    "p": 0.0016339869281045752,
+    "min_attainable_p": 0.000326797385620915,
+    "null_mean": 0.009044041321382609
+   }
+  }
+ },
+ "dyad_reading": "DYAD_SURVIVES",
+ "calibration": {
+  "n_worlds": 200,
+  "naive_hits": 200,
+  "naive_false_positive_rate": 1.0,
+  "community_hits": 9,
+  "community_false_positive_rate": 0.045
+ },
+ "headline": "SURVIVES_BETWEEN_SITES_ONLY"
+}

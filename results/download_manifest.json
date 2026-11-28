@@ -1,0 +1,84 @@
+{
+ "record": "22809603",
+ "doi": "10.5281/zenodo.22809603",
+ "title": "Dataset for \"A signal convention in natural chimpanzee communication\"",
+ "publication_date": "2026-09-17",
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "files": [
+  {
+   "key": "RawData2 Social learning.csv",
+   "size": 1766,
+   "api_size": 1766,
+   "md5": "5e6e0ecb8c03c4e771b55b43157a086f",
+   "api_md5": "5e6e0ecb8c03c4e771b55b43157a086f",
+   "ok": true
+  },
+  {
+   "key": "RawData Social learning.csv",
+   "size": 1778,
+   "api_size": 1778,
+   "md5": "c26e2a3ad07502e3b8289616e80374b9",
+   "api_md5": "c26e2a3ad07502e3b8289616e80374b9",
+   "ok": true
+  },
+  {
+   "key": "Stability.csv",
+   "size": 1732,
+   "api_size": 1732,
+   "md5": "22671adad7a5625cf99fd48ee2a31478",
+   "api_md5": "22671adad7a5625cf99fd48ee2a31478",
+   "ok": true
+  },
+  {
+   "key": "Arbitrariness.R",
+   "size": 36988,
+   "api_size": 36988,
+   "md5": "bd43be3cca2a666e161266a170fc7fa4",
+   "api_md5": "bd43be3cca2a666e161266a170fc7fa4",
+   "ok": true
+  },
+  {
+   "key": "Arbitrariness2_anon.csv",
+   "size": 166649,
+   "api_size": 166649,
+   "md5": "298bd51884384e99968f943fc164a18d",
+   "api_md5": "298bd51884384e99968f943fc164a18d",
+   "ok": true
+  },
+  {
+   "key": "Arbitrariness_anon.csv",
+   "size": 76158,
+   "api_size": 76158,
+   "md5": "cfc1d7ada88e4177ddde4b65bc6ddf8c",
+   "api_md5": "cfc1d7ada88e4177ddde4b65bc6ddf8c",
+   "ok": true
+  },
+  {
+   "key": "Stability.R",
+   "size": 5648,
+   "api_size": 5648,
+   "md5": "374117e3a27844f9935dda386d6eb70e",
+   "api_md5": "374117e3a27844f9935dda386d6eb70e",
+   "ok": true
+  },
+  {
+   "key": "Social Learning.R",
+   "size": 10779,
+   "api_size": 10779,
+   "md5": "d6fa5307d9bb51dacd4db875e782c99a",
+   "api_md5": "d6fa5307d9bb51dacd4db875e782c99a",
+   "ok": true
+  },
+  {
+   "key": "Social learning_anon.csv",
+   "size": 43174,
+   "api_size": 43174,
+   "md5": "f8e45b3a92e418d9cf99aa04901a6a0b",
+   "api_md5": "f8e45b3a92e418d9cf99aa04901a6a0b",
+   "ok": true
+  }
+ ],
+ "missing_needed": [],
+ "ok": true
+}

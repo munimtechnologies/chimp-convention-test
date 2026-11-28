@@ -1,0 +1,266 @@
+{
+ "files": {
+  "Arbitrariness2_anon.csv": {
+   "file": "Arbitrariness2_anon.csv",
+   "encoding": "utf-8-sig",
+   "delimiter": ";",
+   "header": [
+    "",
+    "X.1",
+    "X",
+    "GROUP",
+    "CALLER",
+    "CONTEXT",
+    "POPULATION",
+    "CALL_GROUP",
+    "AGE",
+    "ROLE_MODEL",
+    "SEASON",
+    "AGE_CATEGORIES",
+    "CONDITION",
+    "CALL_FORM",
+    "ROLE_MODEL_group"
+   ],
+   "n_rows": 1316,
+   "columns_found": {
+    "ROLE_MODEL_group": "ROLE_MODEL_group",
+    "GROUP": "GROUP",
+    "SEASON": "SEASON",
+    "CONTEXT": "CONTEXT",
+    "POPULATION": "POPULATION",
+    "AGE": "AGE"
+   },
+   "raw_label_values": {
+    "With Role Model": 1103,
+    "No Role Model": 213
+   },
+   "dropped_unknown_label": 0,
+   "dropped_missing_context": 0,
+   "n_used": 1316,
+   "n_age_parsed": 1316
+  },
+  "Arbitrariness_anon.csv": {
+   "file": "Arbitrariness_anon.csv",
+   "encoding": "utf-8-sig",
+   "delimiter": ";",
+   "header": [
+    "X.1",
+    "X",
+    "GROUP",
+    "CALLER",
+    "CONTEXT",
+    "POPULATION",
+    "CALL_GROUP",
+    "AGE",
+    "ROLE_MODEL",
+    "SEASON",
+    "AGE_CATEGORIES",
+    "Orphan"
+   ],
+   "n_rows": 1240,
+   "columns_found": {
+    "CALLER": "CALLER",
+    "ROLE_MODEL": "ROLE_MODEL",
+    "CONTEXT": "CONTEXT",
+    "GROUP": "GROUP",
+    "SEASON": "SEASON",
+    "AGE": "AGE",
+    "POPULATION": "POPULATION"
+   },
+   "raw_label_values": {
+    "Y": 1034,
+    "N": 206
+   },
+   "dropped": 0,
+   "n_used": 1240
+  },
+  "Social learning_anon.csv": {
+   "file": "Social learning_anon.csv",
+   "encoding": "utf-8-sig",
+   "delimiter": ";",
+   "header": [
+    "CALLER1",
+    "CALLER2",
+    "JD",
+    "GROUP",
+    "SEASON",
+    "GROUP_SIZE",
+    "MIN_AGE",
+    "ROLE_MODEL",
+    "UTT_CALLER1",
+    "UTT_CALLER2",
+    "CAT1",
+    "CAT2"
+   ],
+   "n_rows": 662,
+   "columns_found": {
+    "GROUP": "GROUP",
+    "SEASON": "SEASON",
+    "ROLE_MODEL": "ROLE_MODEL",
+    "JD": "JD",
+    "CAT1": "CAT1",
+    "UTT_CALLER1": "UTT_CALLER1",
+    "UTT_CALLER2": "UTT_CALLER2",
+    "MIN_AGE": "MIN_AGE",
+    "CALLER1": "CALLER1",
+    "CALLER2": "CALLER2"
+   },
+   "raw_label_values": {
+    "Y": 561,
+    "N": 101
+   },
+   "raw_cat1_values": {
+    "Zero": 417,
+    "Between": 190,
+    "One": 55
+   },
+   "jd_direction": "distance",
+   "score_source": "JD",
+   "mean_jd_cat1_zero": 0.0,
+   "mean_jd_cat1_one": 1.0,
+   "n_used": 662,
+   "dropped": 0
+  }
+ },
+ "group_seasons_with_both_labels": [],
+ "contexts": [
+  "Approach",
+  "Feed",
+  "Give aggression",
+  "Groom",
+  "Pant-hoot",
+  "Play",
+  "Rest",
+  "Self-Groom",
+  "Travel",
+  "Vigilant"
+ ],
+ "units": [
+  {
+   "group": "A Group",
+   "season": "2022",
+   "label": "Y",
+   "population": "Tacugama",
+   "n_calls": 182
+  },
+  {
+   "group": "A Group",
+   "season": "2024",
+   "label": "Y",
+   "population": "Tacugama",
+   "n_calls": 107
+  },
+  {
+   "group": "East",
+   "season": "2019",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 98
+  },
+  {
+   "group": "East",
+   "season": "2020",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 47
+  },
+  {
+   "group": "East",
+   "season": "2023",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 55
+  },
+  {
+   "group": "East",
+   "season": "2024",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 205
+  },
+  {
+   "group": "North",
+   "season": "2019",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 2
+  },
+  {
+   "group": "North",
+   "season": "2020",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 90
+  },
+  {
+   "group": "North",
+   "season": "2023",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 33
+  },
+  {
+   "group": "North",
+   "season": "2024",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 38
+  },
+  {
+   "group": "North-East",
+   "season": "2023",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 26
+  },
+  {
+   "group": "Nursery",
+   "season": "2022",
+   "label": "N",
+   "population": "Tacugama",
+   "n_calls": 86
+  },
+  {
+   "group": "Nursery",
+   "season": "2024",
+   "label": "N",
+   "population": "Tacugama",
+   "n_calls": 87
+  },
+  {
+   "group": "Quarantine",
+   "season": "2024",
+   "label": "N",
+   "population": "Tacugama",
+   "n_calls": 11
+  },
+  {
+   "group": "South",
+   "season": "2019",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 29
+  },
+  {
+   "group": "South",
+   "season": "2020",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 49
+  },
+  {
+   "group": "South",
+   "season": "2024",
+   "label": "Y",
+   "population": "Tai",
+   "n_calls": 142
+  },
+  {
+   "group": "Tom&Nico",
+   "season": "2022",
+   "label": "N",
+   "population": "Tacugama",
+   "n_calls": 29
+  }
+ ]
+}
